@@ -1,0 +1,96 @@
+/* Generator Card - Bigger & Prominent */
+.generator-card {
+  background: rgba(255, 255, 255, 0.3);
+  backdrop-filter: blur(30px);
+  padding: 100px 80px;        /* increased padding */
+  border-radius: 32px;        /* slightly larger radius */
+  box-shadow: 0 40px 120px rgba(0, 0, 0, 0.7);
+  width: 100%;
+  max-width: 900px;           /* larger max width */
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 45px;                  /* increased spacing between elements */
+}
+
+.generator-card h2 {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);  /* bigger title */
+  font-weight: 800;
+}
+
+.generator-card input[type="text"] {
+  width: 100%;
+  padding: 30px;              /* bigger input box */
+  border-radius: 20px;
+  border: none;
+  font-size: 2rem;            /* larger font */
+  background: rgba(255, 255, 255, 0.35);
+  color: #fff;
+}
+
+.controls label {
+  font-size: 1.6rem;          /* bigger label */
+  font-weight: 700;
+}
+
+input[type="range"] {
+  width: 100%;
+  margin-top: 15px;
+}
+
+.buttons {
+  display: flex;
+  gap: 35px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.btn {
+  padding: 25px 50px;         /* larger buttons */
+  border-radius: 20px;
+  font-size: 1.7rem;          /* bigger font */
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.btn.generate {
+  background: #ffd700;
+  color: #000;
+}
+
+.btn.generate:hover {
+  background: #ffec99;
+  transform: scale(1.1);
+}
+
+.btn.copy {
+  background: rgba(255, 255, 255, 0.9);
+  color: #333;
+}
+
+.btn.copy:hover {
+  background: #fff;
+  transform: scale(1.1);
+}
+
+/* Responsive tweaks */
+@media (max-width: 900px) {
+  .generator-card {
+    padding: 60px 40px;
+  }
+  .generator-card h2 {
+    font-size: 2.5rem;
+  }
+  .generator-card input[type="text"] {
+    padding: 25px;
+    font-size: 1.8rem;
+  }
+  .controls label {
+    font-size: 1.4rem;
+  }
+  .btn {
+    padding: 20px 40px;
+    font-size: 1.5rem;
+  }
+}
